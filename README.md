@@ -9,7 +9,8 @@ Since the inception of the internet (WWW/World Wide Web), there has been consist
 Bus Topology depends on one single shared connection, this is known as the backbone cable. All the devices on the network are connect to this single line.
 
 
-https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Ethernet_LAN.svg/250px-Ethernet_LAN.svg.pnghttps://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Ethernet_LAN.svg/250px-Ethernet_LAN.svg.png
+<img width="536" height="373" alt="images" src="https://github.com/user-attachments/assets/33988886-3daa-43b4-b229-775307a50383" />
+
 
 
 ### Advantages:
@@ -20,4 +21,4 @@ https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Ethernet_LAN.svg/250px
 
 ### Disadvantages:
 * **Single point of failure:** If a cable in the backbone was to fail or break, then the entire network fails and devices cannot receive or transmit data. In regards to cyber security and network infrastructure, this further hinders CIA Triad, that of Availability, to access data etc.
-* **Performance bottle necks:** When a lot of devices are connected, the download and upload speeds can be slowed down, aka bottlenecked.
+* **Performance bottle necks:** When numerous devices are connected, the download and upload speeds can be slowed down, aka bottlenecked. In regards to Cyber Security, this can be a cause for concern if, a threat actor was to use a DDoS (Distributed Denial of Service) attack to cripple a network.
