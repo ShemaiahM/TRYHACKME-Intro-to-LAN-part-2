@@ -8,6 +8,10 @@ Since the inception of the internet (WWW/World Wide Web), there has been consist
 ## Bus topology
 Bus Topology depends on one single shared connection, this is known as the backbone cable. All the devices on the network are connect to this single line.
 
+
+https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Ethernet_LAN.svg/250px-Ethernet_LAN.svg.pnghttps://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Ethernet_LAN.svg/250px-Ethernet_LAN.svg.png
+
+
 ### Advantages:
 * **Cost Efficient:** Now of the topologies, the Bus topology is one of the most cost-efficient topologies to set up, it requires minimal networking equipment and cabling to connect devices.
 * **Scalable:** Easy to set up and further scaling, adding and removing devices.
